@@ -3,6 +3,9 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+  css: {
+    postcss: './src/postcss.config.js',
+  },
   server: {
     port: 3000,
     proxy: {

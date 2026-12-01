@@ -1,8 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    './index.html',
+    './src/**/*.{js,ts,jsx,tsx}',
   ],
   theme: {
     extend: {
@@ -14,15 +14,15 @@ export default {
           600: '#059669',
           700: '#047857',
           900: '#064e3b',
-        }
-      }
+        },
+      },
     },
   },
   plugins: [
     require('daisyui'),
   ],
   daisyui: {
-    themes: ["corporate", "emerald", "night"],
-    defaultTheme: "corporate",
+    themes: ['corporate', 'emerald', 'night'],
+    defaultTheme: 'corporate',
   },
 };
